@@ -1,0 +1,9 @@
+{
+  "svgPath": "rofa-design.svg",
+  "svgFilename": "rofa-design.svg",
+  "brandColor": "#f2ede4",
+  "tone": "neutral",
+  "motion": "float-spin",
+  "rotateSpeed": 0.3,
+  "source": "https://rofa.se/frontend/view_desktop/design/logos/logo_sv.svg"
+}
